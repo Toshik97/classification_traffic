@@ -1,0 +1,6 @@
+{
+  "model_name": "LightGBM",
+  "model_path": "saved_models/v1/BEST_LightGBM_20250917_205425",
+  "accuracy": 0.9910714285714286,
+  "timestamp": "20250917_205425"
+}
